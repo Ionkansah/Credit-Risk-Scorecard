@@ -55,7 +55,7 @@ This is a demonstration, not a credit decision or financial advice.
 
 ## Data
 
-166,459 personal loans over 36 months, issued by LendingClub from 2010 to 2013. All had ended by the 2017 snapshot, so every outcome is known. The files were published by LendingClub and collected in the [LendingClubData](https://github.com/kuhnrl30/LendingClubData) R package by Ryan Kuhn (MIT licence). `scripts/prepare_data.py` shows exactly which columns were kept and why.
+166,459 personal loans over 36 months, issued by LendingClub from 2010 to 2013. All had ended by the 2017 snapshot, so every outcome is known. The files were published by LendingClub and collected in the [LendingClubData](https://github.com/kuhnrl30/LendingClubData) R package by Ryan Kuhn (MIT licence, [notice here](data/README.md)). `scripts/prepare_data.py` shows exactly which columns were kept and why.
 
 ## Run it
 
