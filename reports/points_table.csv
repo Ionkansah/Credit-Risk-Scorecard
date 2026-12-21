@@ -1,0 +1,51 @@
+input,answer,loans,default_rate,woe,points
+Annual income,"Under $25,000",3377,0.1732,-0.385,41
+Annual income,"$25,000 to $40,000",11642,0.1646,-0.323,44
+Annual income,"$40,000 to $45,000",5235,0.1532,-0.238,47
+Annual income,"$45,000 to $60,000",14004,0.132,-0.064,55
+Annual income,"$60,000 to $70,000",8068,0.1155,0.088,62
+Annual income,"$70,000 to $90,000",10700,0.1044,0.202,67
+Annual income,"$90,000 to $100,000",3368,0.0897,0.369,74
+Annual income,"$100,000 or more",9643,0.0769,0.537,82
+Card balance as a share of limit,Under 15%,6333,0.0782,0.519,90
+Card balance as a share of limit,15% to 30%,7207,0.0896,0.37,81
+Card balance as a share of limit,30% to 45%,9668,0.1107,0.136,66
+Card balance as a share of limit,45% to 55%,7984,0.121,0.035,60
+Card balance as a share of limit,55% to 65%,9008,0.129,-0.038,56
+Card balance as a share of limit,65% to 85%,17274,0.1434,-0.16,48
+Card balance as a share of limit,85% to 90%,3609,0.1585,-0.279,41
+Card balance as a share of limit,90% or more,4888,0.1721,-0.377,35
+Card balance as a share of limit,Missing,66,0.2273,0.0,58
+Loan as a share of income,Under 10%,15131,0.1028,0.219,65
+Loan as a share of income,10% to 20%,23981,0.1109,0.134,62
+Loan as a share of income,20% to 25%,9267,0.1279,-0.028,57
+Loan as a share of income,25% to 30%,6790,0.1443,-0.168,52
+Loan as a share of income,30% to 35%,5224,0.1627,-0.31,48
+Loan as a share of income,35% or more,5644,0.1797,-0.429,44
+Loan purpose,Car or major purchase,4074,0.0862,0.413,81
+Loan purpose,Pay off credit cards,12353,0.1018,0.229,71
+Loan purpose,"Home, wedding or holiday",6256,0.1068,0.176,68
+Loan purpose,Combine debts,34754,0.1318,-0.062,54
+Loan purpose,"Medical, moving or other",6703,0.1484,-0.201,47
+Loan purpose,Small business,1897,0.2061,-0.6,24
+Credit applications in last 6 months,None,33634,0.1075,0.17,70
+Credit applications in last 6 months,1,18176,0.131,-0.055,54
+Credit applications in last 6 months,2,9117,0.1497,-0.211,43
+Credit applications in last 6 months,3 or more,5110,0.173,-0.383,30
+Monthly debt as a share of income,Under 7%,9695,0.0988,0.263,63
+Monthly debt as a share of income,7% to 13%,16577,0.1094,0.15,61
+Monthly debt as a share of income,13% to 16%,9482,0.1215,0.031,59
+Monthly debt as a share of income,16% to 23%,19617,0.1344,-0.085,56
+Monthly debt as a share of income,23% to 28%,7178,0.1509,-0.22,54
+Monthly debt as a share of income,28% or more,3488,0.1723,-0.379,51
+Home,Mortgage,28547,0.107,0.174,62
+Home,Owns outright,5342,0.1352,-0.092,56
+Home,Rents or other,32148,0.139,-0.123,55
+Length of credit history,Under 6 years,5380,0.161,-0.297,48
+Length of credit history,6 to 16 years,39668,0.1277,-0.026,57
+Length of credit history,16 years or more,20989,0.1102,0.141,63
+Time in job,10 years or more,16583,0.1201,0.044,60
+Time in job,Under 10 years,46916,0.1232,0.015,59
+Time in job,Not given,2538,0.186,-0.472,37
+Late payments in last 2 years,None,57804,0.1229,0.018,60
+Late payments in last 2 years,1 or more,8233,0.1382,-0.118,46

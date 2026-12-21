@@ -1,0 +1,58 @@
+{
+  "development": {
+    "issued": "2010 to 2012",
+    "loans": 66037,
+    "default_rate": 0.1248
+  },
+  "test": {
+    "issued": "2013",
+    "loans": 100422,
+    "default_rate": 0.1233,
+    "predicted_default_rate": 0.1232,
+    "lent": 1272089850,
+    "expected_loss": 81488716,
+    "actual_loss": 76712438,
+    "expected_vs_actual": 0.062
+  },
+  "assumptions_from_development": {
+    "ead_share_of_loan": 0.587,
+    "lgd": 0.914
+  },
+  "what_happened_in_test": {
+    "ead_share_of_loan": 0.574,
+    "lgd": 0.89
+  },
+  "score_shift_psi": 0.012,
+  "on_test_loans": {
+    "scorecard": {
+      "auc": 0.633,
+      "auc_95_range": [
+        0.628,
+        0.638
+      ],
+      "gini": 0.265,
+      "ks": 0.192
+    },
+    "gradient_boosting_same_inputs": {
+      "auc": 0.634,
+      "auc_95_range": [
+        0.629,
+        0.638
+      ],
+      "gini": 0.267,
+      "ks": 0.195
+    },
+    "lenders_own_grade": {
+      "auc": 0.649,
+      "auc_95_range": [
+        0.645,
+        0.654
+      ],
+      "gini": 0.298,
+      "ks": 0.219
+    }
+  },
+  "on_development_loans": {
+    "scorecard_auc": 0.645
+  }
+}
